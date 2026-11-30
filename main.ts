@@ -315,8 +315,11 @@ fillRect(702, 700, 10, 244, BOX_DARK, 0.35);
 // 11. Paws resting on the box rim.
 fillEllipse(436, 716, 48, 30, CREAM_FUR, 1);
 fillEllipse(588, 716, 48, 30, CREAM_FUR, 1);
-thickLine(436, 700, 436, 730, 3, [220, 180, 140], 0.7);
-thickLine(588, 700, 588, 730, 3, [220, 180, 140], 0.7);
+// Two toe creases per paw so they read as paws, not plain blobs.
+thickLine(424, 700, 424, 728, 3, [220, 180, 140], 0.7);
+thickLine(448, 700, 448, 728, 3, [220, 180, 140], 0.7);
+thickLine(576, 700, 576, 728, 3, [220, 180, 140], 0.7);
+thickLine(600, 700, 600, 728, 3, [220, 180, 140], 0.7);
 
 // 12. Butterfly drifting by (the kitten's whole story: it watches it).
 fillEllipse(762, 292, 26, 34, [179, 136, 235], 1, 0.5);
@@ -326,6 +329,9 @@ fillEllipse(796, 300, 16, 22, [255, 170, 120], 0.95, -0.5);
 thickLine(782, 268, 782, 330, 7, BROWN, 0.9);
 thickLine(782, 268, 766, 246, 3, BROWN, 0.8);
 thickLine(782, 268, 798, 246, 3, BROWN, 0.8);
+// Rounded knobs on the antenna tips, so they read as antennae, not sticks.
+fillCircle(766, 246, 4.5, BROWN, 0.9);
+fillCircle(798, 246, 4.5, BROWN, 0.9);
 
 // 13. Two tiny hearts floating up.
 function heart(cx: number, cy: number, s: number, c: RGB, a: number): void {
